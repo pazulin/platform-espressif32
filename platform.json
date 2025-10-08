@@ -33,7 +33,7 @@
       "type": "framework",
       "optional": true,
       "owner": "tasmota",
-      "version": "https://github.com/Jason2866/esp32-arduino-lib-builder/releases/download/0410-1220-5.4/framework-arduinoespressif32-release_v5.4-a0ea0e58.tar.xz"
+      "version": "https://github.com/Jason2866/esp32-arduino-lib-builder/releases/download/0810-1637-5.4/framework-arduinoespressif32-release_v5.4-a0ea0e58.tar.xz"
     },
     "framework-espidf": {
       "type": "framework",
