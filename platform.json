@@ -33,13 +33,13 @@
       "type": "framework",
       "optional": true,
       "owner": "tasmota",
-      "version": "https://github.com/Jason2866/esp32-arduino-lib-builder/releases/download/1810-1145-5.5_gcc152/framework-arduinoespressif32-release_v5.5_gcc152-e219b508.tar.xz"
+      "version": "https://github.com/Jason2866/esp32-arduino-lib-builder/releases/download/2310-0958-5.5_gcc152/framework-arduinoespressif32-release_v5.5_gcc152-1a778793.tar.xz"
     },
     "framework-espidf": {
       "type": "framework",
       "optional": true,
       "owner": "tasmota",
-      "version": "https://github.com/tasmota/esp-idf/releases/download/v5.5.1.251016-gcc152/esp-idf-v5.5.1.251016-gcc152.tar.xz"
+      "version": "https://github.com/tasmota/esp-idf/releases/download/v5.5.1.251017-gcc152/esp-idf-v5.5.1.251017-gcc152.tar.xz"
     },
     "toolchain-xtensa-esp-elf": {
       "type": "toolchain",
